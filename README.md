@@ -13,6 +13,7 @@ A simple todo app was created using plain HTML, CSS, and JavaScript.
 - Delete button for each todo item
 - Add todo by clicking the Add button
 - Add todo by pressing Enter
+- Todos persist using localStorage after page refresh
 - Basic responsive, clean styling
 
 ## Project Files
@@ -58,9 +59,26 @@ Global Git identity was configured:
 2. Log out and log back in (or reboot)
 3. Verify with: `docker info`
 
+## Run This App in Docker
+
+Build the image:
+
+```bash
+docker build -t todo-app .
+```
+
+Run the container:
+
+```bash
+docker run --rm -p 8080:80 --name todo-app-container todo-app
+```
+
+Open in browser:
+
+- http://localhost:8080
+
 ## Next Suggested Improvements
 
-- Persist todos in localStorage so items remain after refresh
 - Add task completion toggle (checkbox)
 - Add edit capability for existing todos
 - Add filter controls (All / Active / Completed)
